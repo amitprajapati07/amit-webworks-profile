@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=220&section=header&text=Amit%20Kumar&fontSize=82&fontColor=58a6ff&animation=twinkling&fontAlignY=38&desc=Backend%20Developer%20%7C%20Python%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=20&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:1e1b4b,100:0f766e&height=220&section=header&text=Amit%20Kumar&fontSize=82&fontColor=f0f6fc&animation=twinkling&fontAlignY=38&desc=Backend%20Developer%20%7C%20Python%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=20&descColor=a78bfa" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&background=0D111700&center=true&vCenter=true&multiline=true&width=750&height=110&lines=Backend+Developer+%7C+3.5%2B+Years+of+Experience;Django+%E2%9A%A1+FastAPI+%E2%9A%A1+Celery+%E2%9A%A1+Redis+%E2%9A%A1+WebSockets;AI+Agents+%7C+LLM+Integration+%7C+System+Design)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A78BFA&background=0D111700&center=true&vCenter=true&multiline=true&width=750&height=110&lines=Backend+Developer+%7C+3.5%2B+Years+of+Experience;Django+%E2%9A%A1+FastAPI+%E2%9A%A1+Celery+%E2%9A%A1+Redis+%E2%9A%A1+WebSockets;AI+Agents+%7C+LLM+Integration+%7C+System+Design)](https://git.io/typing-svg)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=amitprajapati07&color=58a6ff&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=amitprajapati07&color=a78bfa&style=flat-square&label=Profile+Views)
 &nbsp;
-![GitHub followers](https://img.shields.io/github/followers/amitprajapati07?style=flat-square&color=58a6ff&labelColor=161b22)
+![GitHub followers](https://img.shields.io/github/followers/amitprajapati07?style=flat-square&color=2dd4bf&labelColor=161b22)
 &nbsp;
-![Years Badge](https://img.shields.io/badge/Experience-3.5%2B%20Years-58a6ff?style=flat-square&labelColor=161b22)
+![Years Badge](https://img.shields.io/badge/Experience-3.5%2B%20Years-2dd4bf?style=flat-square&labelColor=161b22)
 
 </div>
 
@@ -226,7 +226,7 @@ print(str(amit))
 ![JWT](https://img.shields.io/badge/JWT-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=ffffff)
 ![OAuth2](https://img.shields.io/badge/OAuth%202.0-0d1117?style=for-the-badge&logo=oauth&logoColor=EB5424)
 ![SAML2](https://img.shields.io/badge/SAML%202.0-0d1117?style=for-the-badge&logo=auth0&logoColor=EB5424)
-![RBAC](https://img.shields.io/badge/RBAC-0d1117?style=for-the-badge&logo=shield&logoColor=58a6ff)
+![RBAC](https://img.shields.io/badge/RBAC-0d1117?style=for-the-badge&logo=shield&logoColor=a78bfa)
 
 </td></tr>
 </table>
@@ -240,8 +240,8 @@ print(str(amit))
 ![Razorpay](https://img.shields.io/badge/Razorpay-0d1117?style=for-the-badge&logo=razorpay&logoColor=02042B)
 ![PayPal](https://img.shields.io/badge/PayPal-0d1117?style=for-the-badge&logo=paypal&logoColor=00457C)
 ![Xero](https://img.shields.io/badge/Xero-0d1117?style=for-the-badge&logo=xero&logoColor=13B5EA)
-![Superloop](https://img.shields.io/badge/Superloop%20API-0d1117?style=for-the-badge&logoColor=58a6ff)
-![RapidID](https://img.shields.io/badge/RapidID%20API-0d1117?style=for-the-badge&logoColor=58a6ff)
+![Superloop](https://img.shields.io/badge/Superloop%20API-0d1117?style=for-the-badge&logoColor=a78bfa)
+![RapidID](https://img.shields.io/badge/RapidID%20API-0d1117?style=for-the-badge&logoColor=a78bfa)
 
 </td></tr>
 </table>
@@ -282,7 +282,7 @@ print(str(amit))
 ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0d1117?style=for-the-badge&logo=bitbucket&logoColor=0052CC)
 ![Postman](https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Cursor](https://img.shields.io/badge/Cursor%20IDE-0d1117?style=for-the-badge&logoColor=58a6ff)
+![Cursor](https://img.shields.io/badge/Cursor%20IDE-0d1117?style=for-the-badge&logoColor=a78bfa)
 ![Agile](https://img.shields.io/badge/Agile-0d1117?style=for-the-badge&logo=jira&logoColor=0052CC)
 
 </td></tr>
@@ -326,7 +326,7 @@ print(str(amit))
       <p>RapidID API integration supporting 11 AU document types. Achieved <strong>98% verification accuracy</strong> with robust validation logic and exception handling.</p>
       <p>
         <img src="https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=092E20&color=0d1117"/>
-        <img src="https://img.shields.io/badge/RapidID%20API-0d1117?style=flat-square&logoColor=58a6ff"/>
+        <img src="https://img.shields.io/badge/RapidID%20API-0d1117?style=flat-square&logoColor=a78bfa"/>
         <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB&color=0d1117"/>
       </p>
     </td>
@@ -365,7 +365,7 @@ print(str(amit))
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🏢 Kinetic HRMS &nbsp;<img src="https://img.shields.io/badge/Featured%20Project-e3b341?style=flat-square&logoColor=black"/></h3>
+      <h3>🏢 Kinetic HRMS &nbsp;<img src="https://img.shields.io/badge/Featured%20Project-2dd4bf?style=flat-square&logoColor=black"/></h3>
       <p><em>Full-Stack Multi-Tenant HR Management System</em></p>
       <p>
         End-to-end HRMS covering the complete employee lifecycle — attendance, leaves, payroll, shifts, onboarding/offboarding, and approval workflows.
@@ -375,13 +375,13 @@ print(str(amit))
         <tr>
           <td><strong>📦 Core Modules</strong></td>
           <td>
-            <img src="https://img.shields.io/badge/🕐%20Attendance-0d1117?style=flat-square&logoColor=58a6ff"/>
-            <img src="https://img.shields.io/badge/🌴%20Leaves%20%26%20WFH-0d1117?style=flat-square&logoColor=3fb950"/>
+            <img src="https://img.shields.io/badge/🕐%20Attendance-0d1117?style=flat-square&logoColor=a78bfa"/>
+            <img src="https://img.shields.io/badge/🌴%20Leaves%20%26%20WFH-0d1117?style=flat-square&logoColor=2dd4bf"/>
             <img src="https://img.shields.io/badge/💰%20Payroll%20%26%20Expenses-0d1117?style=flat-square&logoColor=e3b341"/>
-            <img src="https://img.shields.io/badge/🔄%20Regularization-0d1117?style=flat-square&logoColor=a371f7"/>
-            <img src="https://img.shields.io/badge/👥%20Onboarding%20%26%20Offboarding-0d1117?style=flat-square&logoColor=58a6ff"/>
-            <img src="https://img.shields.io/badge/🗓️%20Shifts-0d1117?style=flat-square&logoColor=39d353"/>
-            <img src="https://img.shields.io/badge/⚙️%20Workflows-0d1117?style=flat-square&logoColor=f85149"/>
+            <img src="https://img.shields.io/badge/🔄%20Regularization-0d1117?style=flat-square&logoColor=a78bfa"/>
+            <img src="https://img.shields.io/badge/👥%20Onboarding%20%26%20Offboarding-0d1117?style=flat-square&logoColor=a78bfa"/>
+            <img src="https://img.shields.io/badge/🗓️%20Shifts-0d1117?style=flat-square&logoColor=2dd4bf"/>
+            <img src="https://img.shields.io/badge/⚙️%20Workflows-0d1117?style=flat-square&logoColor=f472b6"/>
           </td>
         </tr>
         <tr>
@@ -391,7 +391,7 @@ print(str(amit))
             <img src="https://img.shields.io/badge/JWT%20Auth-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=ffffff"/>
             <img src="https://img.shields.io/badge/Multi--Tenant-0d1117?style=flat-square&logo=django&logoColor=ff1709"/>
             <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=316192"/>
-            <img src="https://img.shields.io/badge/RBAC-0d1117?style=flat-square&logoColor=58a6ff"/>
+            <img src="https://img.shields.io/badge/RBAC-0d1117?style=flat-square&logoColor=a78bfa"/>
           </td>
         </tr>
         <tr>
@@ -399,7 +399,7 @@ print(str(amit))
           <td>
             <img src="https://img.shields.io/badge/React%20JS-0d1117?style=flat-square&logo=react&logoColor=61DAFB"/>
             <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF"/>
-            <img src="https://img.shields.io/badge/20%2B%20Pages-0d1117?style=flat-square&logoColor=58a6ff"/>
+            <img src="https://img.shields.io/badge/20%2B%20Pages-0d1117?style=flat-square&logoColor=a78bfa"/>
           </td>
         </tr>
         <tr>
@@ -415,7 +415,7 @@ print(str(amit))
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🎬 AI Reel Generator &nbsp;<img src="https://img.shields.io/badge/Featured%20Project-e3b341?style=flat-square&logoColor=black"/></h3>
+      <h3>🎬 AI Reel Generator &nbsp;<img src="https://img.shields.io/badge/Featured%20Project-2dd4bf?style=flat-square&logoColor=black"/></h3>
       <p><em>Auto-Generate Professional Instagram Reels with Full AI Pipeline</em></p>
       <p>
         Production-ready platform that converts a <strong>topic → complete 9:16 Instagram Reel</strong> with consistent character, voice, and visual style.
@@ -428,7 +428,7 @@ print(str(amit))
             <img src="https://img.shields.io/badge/GPT--4o-0d1117?style=flat-square&logo=openai&logoColor=74aa9c"/>
             <img src="https://img.shields.io/badge/Veo%203.1-0d1117?style=flat-square&logo=google&logoColor=4285F4"/>
             <img src="https://img.shields.io/badge/DALL·E%203-0d1117?style=flat-square&logo=openai&logoColor=74aa9c"/>
-            <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logoColor=a371f7"/>
+            <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logoColor=a78bfa"/>
           </td>
         </tr>
         <tr>
@@ -447,7 +447,7 @@ print(str(amit))
             <img src="https://img.shields.io/badge/React%20JS-0d1117?style=flat-square&logo=react&logoColor=61DAFB"/>
             <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF"/>
             <img src="https://img.shields.io/badge/Live%20Polling-0d1117?style=flat-square&logo=socketdotio&logoColor=ffffff"/>
-            <img src="https://img.shields.io/badge/9:16%20Player-0d1117?style=flat-square&logoColor=58a6ff"/>
+            <img src="https://img.shields.io/badge/9:16%20Player-0d1117?style=flat-square&logoColor=a78bfa"/>
           </td>
         </tr>
         <tr>
@@ -473,6 +473,7 @@ print(str(amit))
 ### Focus Distribution
 
 ```mermaid
+%%{init: {'theme':'dark','themeVariables': {'pie1':'#a78bfa','pie2':'#2dd4bf','pie3':'#7c3aed','pie4':'#14b8a6','pie5':'#6b7280','pieStrokeColor':'#0d1117','pieOuterStrokeColor':'#0d1117'}}}%%
 pie title Development Focus
     "Backend Development" : 42
     "AI & Automation" : 23
@@ -487,9 +488,9 @@ pie title Development Focus
 
 | 🏗️ Specialisation | 📌 Domain | 🚀 Approach |
 |:---:|:---:|:---:|
-| ![Backend](https://img.shields.io/badge/Backend%20Systems-0d1117?style=flat-square&color=1e3a5f&logoColor=58a6ff) | ![Telecom](https://img.shields.io/badge/Telecom%20%26%20ISP-0d1117?style=flat-square&color=1a3a2a&logoColor=3fb950) | ![Production](https://img.shields.io/badge/Production%20First-0d1117?style=flat-square&color=3a1a1a&logoColor=f85149) |
-| ![AI](https://img.shields.io/badge/AI%20Automation-0d1117?style=flat-square&color=2d1b4e&logoColor=a371f7) | ![Fintech](https://img.shields.io/badge/Fintech%20%26%20Billing-0d1117?style=flat-square&color=3a2d1a&logoColor=e3b341) | ![Clean Code](https://img.shields.io/badge/Clean%20Architecture-0d1117?style=flat-square&color=1a3a3a&logoColor=39d353) |
-| ![Real-time](https://img.shields.io/badge/Real--Time%20Systems-0d1117?style=flat-square&color=1e2d4e&logoColor=58a6ff) | ![Identity](https://img.shields.io/badge/Identity%20%26%20Auth-0d1117?style=flat-square&color=3a1a2d&logoColor=a371f7) | ![Scale](https://img.shields.io/badge/Scalable%20Design-0d1117?style=flat-square&color=1a2d1a&logoColor=3fb950) |
+| ![Backend](https://img.shields.io/badge/Backend%20Systems-0d1117?style=flat-square&color=2e1065&logoColor=a78bfa) | ![Telecom](https://img.shields.io/badge/Telecom%20%26%20ISP-0d1117?style=flat-square&color=134e4a&logoColor=2dd4bf) | ![Production](https://img.shields.io/badge/Production%20First-0d1117?style=flat-square&color=3b0764&logoColor=f472b6) |
+| ![AI](https://img.shields.io/badge/AI%20Automation-0d1117?style=flat-square&color=2e1065&logoColor=a78bfa) | ![Fintech](https://img.shields.io/badge/Fintech%20%26%20Billing-0d1117?style=flat-square&color=422006&logoColor=e3b341) | ![Clean Code](https://img.shields.io/badge/Clean%20Architecture-0d1117?style=flat-square&color=134e4a&logoColor=2dd4bf) |
+| ![Real-time](https://img.shields.io/badge/Real--Time%20Systems-0d1117?style=flat-square&color=1e1b4b&logoColor=a78bfa) | ![Identity](https://img.shields.io/badge/Identity%20%26%20Auth-0d1117?style=flat-square&color=3b0764&logoColor=a78bfa) | ![Scale](https://img.shields.io/badge/Scalable%20Design-0d1117?style=flat-square&color=134e4a&logoColor=2dd4bf) |
 
 </div>
 
@@ -505,17 +506,17 @@ pie title Development Focus
   <tr>
     <td align="center" width="33%">
       <h3>🚀 Performance</h3>
-      <img src="https://img.shields.io/badge/Latency%20Reduced-40%25-3fb950?style=for-the-badge&labelColor=0d1117"/>
+      <img src="https://img.shields.io/badge/Latency%20Reduced-40%25-2dd4bf?style=for-the-badge&labelColor=0d1117"/>
       <br/><sub>Async task pipeline optimisation via Celery + FastAPI</sub>
     </td>
     <td align="center" width="33%">
       <h3>⏱️ Reliability</h3>
-      <img src="https://img.shields.io/badge/Production%20Uptime-99.9%25-58a6ff?style=for-the-badge&labelColor=0d1117"/>
+      <img src="https://img.shields.io/badge/Production%20Uptime-99.9%25-a78bfa?style=for-the-badge&labelColor=0d1117"/>
       <br/><sub>Docker + AWS + Nginx/Gunicorn load-balanced deployment</sub>
     </td>
     <td align="center" width="33%">
       <h3>🎯 Accuracy</h3>
-      <img src="https://img.shields.io/badge/Verification%20Accuracy-98%25-a371f7?style=for-the-badge&labelColor=0d1117"/>
+      <img src="https://img.shields.io/badge/Verification%20Accuracy-98%25-a78bfa?style=for-the-badge&labelColor=0d1117"/>
       <br/><sub>RWTS Identity Verification via RapidID API</sub>
     </td>
   </tr>
@@ -527,12 +528,12 @@ pie title Development Focus
     </td>
     <td align="center">
       <h3>📅 Experience</h3>
-      <img src="https://img.shields.io/badge/Years%20of%20Experience-3.5%2B-f85149?style=for-the-badge&labelColor=0d1117"/>
+      <img src="https://img.shields.io/badge/Years%20of%20Experience-3.5%2B-f472b6?style=for-the-badge&labelColor=0d1117"/>
       <br/><sub>Across ISP, Telecom, Fintech, Identity & AI domains</sub>
     </td>
     <td align="center">
       <h3>📦 Productivity</h3>
-      <img src="https://img.shields.io/badge/Team%20Productivity%20Boost-20%25-39d353?style=for-the-badge&labelColor=0d1117"/>
+      <img src="https://img.shields.io/badge/Team%20Productivity%20Boost-20%25-2dd4bf?style=for-the-badge&labelColor=0d1117"/>
       <br/><sub>Python automation scripts & workflow improvements</sub>
     </td>
   </tr>
@@ -548,14 +549,14 @@ pie title Development Focus
 ![FastAPI](https://img.shields.io/badge/FastAPI%20Pro-009688?style=flat-square&logo=fastapi&logoColor=white)&nbsp;
 ![AWS Deployed](https://img.shields.io/badge/AWS%20Deployed-FF9900?style=flat-square&logo=amazonaws&logoColor=white)&nbsp;
 ![Docker](https://img.shields.io/badge/Docker%20Containerised-2CA5E0?style=flat-square&logo=docker&logoColor=white)&nbsp;
-![AI Integrated](https://img.shields.io/badge/AI%20Agent%20Integrated-a371f7?style=flat-square&logo=openai&logoColor=white)&nbsp;
-![Payments](https://img.shields.io/badge/Multi--Gateway%20Payments-3fb950?style=flat-square&logo=stripe&logoColor=white)
+![AI Integrated](https://img.shields.io/badge/AI%20Agent%20Integrated-7c3aed?style=flat-square&logo=openai&logoColor=white)&nbsp;
+![Payments](https://img.shields.io/badge/Multi--Gateway%20Payments-14b8a6?style=flat-square&logo=stripe&logoColor=white)
 
 ### 🏢 Professional Achievements
 
 ![Mentor](https://img.shields.io/badge/Junior%20Dev%20Mentor-e3b341?style=flat-square&logo=github&logoColor=black)&nbsp;
-![Production Systems](https://img.shields.io/badge/3%2B%20Production%20Systems%20Delivered-58a6ff?style=flat-square&logo=githubactions&logoColor=white)&nbsp;
-![99.9 Uptime](https://img.shields.io/badge/99.9%25%20Uptime%20Achieved-f85149?style=flat-square&logo=statuspage&logoColor=white)&nbsp;
+![Production Systems](https://img.shields.io/badge/3%2B%20Production%20Systems%20Delivered-7c3aed?style=flat-square&logo=githubactions&logoColor=white)&nbsp;
+![99.9 Uptime](https://img.shields.io/badge/99.9%25%20Uptime%20Achieved-14b8a6?style=flat-square&logo=statuspage&logoColor=white)&nbsp;
 ![Cert](https://img.shields.io/badge/Python%20Certified-3776AB?style=flat-square&logo=python&logoColor=white)
 
 </div>
@@ -572,9 +573,9 @@ pie title Development Focus
 
 | 💼 Open To | 🎯 Interested In |
 |:---:|:---:|
-| ![Freelance](https://img.shields.io/badge/Freelance%20Projects-0d1117?style=for-the-badge&color=1e3a5f&logoColor=58a6ff) | ![AI Projects](https://img.shields.io/badge/AI%20%26%20LLM%20Projects-0d1117?style=for-the-badge&color=2d1b4e&logoColor=a371f7) |
-| ![Remote](https://img.shields.io/badge/Remote%20Full--Time-0d1117?style=for-the-badge&color=1a3a2a&logoColor=3fb950) | ![Automation](https://img.shields.io/badge/Automation%20Systems-0d1117?style=for-the-badge&color=3a2d1a&logoColor=e3b341) |
-| ![Open Source](https://img.shields.io/badge/Open%20Source%20Contribution-0d1117?style=for-the-badge&color=3a1a1a&logoColor=f85149) | ![Scalable Backend](https://img.shields.io/badge/Scalable%20Backend%20Systems-0d1117?style=for-the-badge&color=1a3a3a&logoColor=39d353) |
+| ![Freelance](https://img.shields.io/badge/Freelance%20Projects-0d1117?style=for-the-badge&color=2e1065&logoColor=a78bfa) | ![AI Projects](https://img.shields.io/badge/AI%20%26%20LLM%20Projects-0d1117?style=for-the-badge&color=2e1065&logoColor=a78bfa) |
+| ![Remote](https://img.shields.io/badge/Remote%20Full--Time-0d1117?style=for-the-badge&color=134e4a&logoColor=2dd4bf) | ![Automation](https://img.shields.io/badge/Automation%20Systems-0d1117?style=for-the-badge&color=422006&logoColor=e3b341) |
+| ![Open Source](https://img.shields.io/badge/Open%20Source%20Contribution-0d1117?style=for-the-badge&color=3b0764&logoColor=f472b6) | ![Scalable Backend](https://img.shields.io/badge/Scalable%20Backend%20Systems-0d1117?style=for-the-badge&color=134e4a&logoColor=2dd4bf) |
 
 <br/>
 
@@ -623,7 +624,7 @@ Timeline ───────────────────────�
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amit-kumar-prajapati-314b58249)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-amit-kumar.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-amit-kumar.vercel.app)
 
 </div>
 
@@ -632,9 +633,8 @@ Timeline ───────────────────────�
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=amitprajapati07&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=amitprajapati07&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,50:161b22,100:0d1117&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e1b4b,100:4c1d95&height=130&section=footer" width="100%"/>
 
 </div>
-
