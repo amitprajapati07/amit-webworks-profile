@@ -137,7 +137,7 @@ class AmitKumar:
 # Instantiate & greet
 amit = AmitKumar()
 print(str(amit))
-# 👨‍💻 Amit Kumar | Backend Developer — Python (Django / FastAPI) | Ludhiana, Punjab, India 🇮🇳
+# 👨‍💻 Amit Kumar | Backend Developer — Python (Django / FastAPI) | Mohali, Punjab, India 🇮🇳
 ```
 
 ---
